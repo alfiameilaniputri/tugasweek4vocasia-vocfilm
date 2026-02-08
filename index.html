@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VocFilm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="menu-icon" id="menu-icon">
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="brand-logo">VocFilm</div>
+            <ul class="nav-list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Watchlist</a></li>
+                <li><a href="#">Popular</a></li>
+            </ul>
+            <div class="auth-actions">
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="intro-section">
+            <h1>Welcome Sahabat VocFilm!</h1>
+            <p>Silahkan Cari Film Yang Akan Kamu Review!</p>
+            <input type="text" id="movie-search-bar" placeholder="Silahkan Cari Disini.">
+        </section>
+
+       <!-- Film Section -->
+    <section class="film-section">
+        <section class="trending-films">
+            <h2 id="section-title-trending">Trending</h2>
+            <p id="no-film-message" style="display: none; color: red; margin: 20px;">Result not found</p>
+            <div class="film-list">
+                <div class="film-item">
+                    <img src="assets/Poster Kuasa Gelap.jpg"
+                        alt="Poster Film Kuasa Gelap">
+                    <p>Kuasa Gelap</p>
+                </div>
+                <div class="film-item">
+                    <img src="assets/Poster Lembayung.jpg"
+                        alt="Poster Film Lembayung">
+                    <p>Lembayung</p>
+                </div>
+                <div class="film-item">
+                    <img src="assets/Poster Home Sweet Loan.jpg"
+                        alt="Poster Film Home Sweet Loan">
+                    <p>Home Sweet Loan</p>
+                </div>
+                <div class="film-item">
+                    <img src="assets/Poster Ancika.jpg"
+                        alt="Poster Film Ancika">
+                    <p>Ancika</p>
+                </div>
+                <div class="film-item">
+                    <img src="assets/Poster Ipar adalah Maut.jpg"
+                        alt="Poster film Ipar adalah Maut">
+                    <p>Ipar adalah Maut</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="latest-films">
+            <h2 id="section-title-latest">Latest</h2>
+            <div class="film-list">
+                <div class="film-item">
+                    <img src="assets/Poster Pasutri Gaje.png"
+                        alt="Poster Film Pasutri Gaje">
+                    <p>Pasutri Gaje</p>
+                </div>
+                <div class="film-item">
+                    <img src="assets/Poster Mangkujiwo.jpeg"
+                        alt="Poster Film Mangkujiwo">
+                    <p>Mangkujiwo</p>
+                </div>
+                <div class="film-item">
+                    <img src="assets/Poster KKN di Desa Penari 2022.png"
+                        alt="Poster Film KKN di Desa Penari 2022">
+                    <p>KKN di Desa Penari (2022)</p>
+                </div>
+            </div>
+        </section>
+    </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Alfia Meilani Putri</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
